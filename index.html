@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>World Analog Clocks</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>World Analog Clocks</h1>
+      <p>Live local time with day/night view for major cities.</p>
+    </header>
+
+    <main id="clock-grid" class="clock-grid" aria-live="polite"></main>
+
+    <template id="clock-card-template">
+      <section class="clock-card day">
+        <h2 class="city-name"></h2>
+        <div class="clock" role="img" aria-label="Analog clock">
+          <div class="dial-center"></div>
+          <div class="hand hour-hand"></div>
+          <div class="hand minute-hand"></div>
+          <div class="hand second-hand"></div>
+          <div class="marker marker-12"></div>
+          <div class="marker marker-3"></div>
+          <div class="marker marker-6"></div>
+          <div class="marker marker-9"></div>
+        </div>
+        <p class="digital-time"></p>
+        <p class="phase-label"></p>
+      </section>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
